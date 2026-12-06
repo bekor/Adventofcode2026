@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AdventOfCode2026_Day01/AdventOfCode2026_Day01.vcxproj" Id="8f132bf1-1f47-47cd-a1cc-395d1ef0eba8" />
+  <Project Path="Common/Common.vcxproj" Id="d6007a75-f696-4207-b947-a1e2d41256f0" />
+  <Project Path="Day02/Day02.vcxproj" Id="6f967a56-da75-49f4-8e95-3bf9a51e146d" />
+  <Project Path="Day03/Day03.vcxproj" Id="8916b46a-e428-4764-9595-c06dd25bb92d" />
+  <Project Path="Day04/Day04.vcxproj" Id="c512011c-71ab-42d1-8f24-a16b3753f4af" />
+  <Project Path="Day05/Day05.vcxproj" Id="dc33f950-1cc7-4353-aba4-35a4dba06ef1" />
+</Solution>
